@@ -562,7 +562,7 @@ function render() {
     $('slopeSrc').innerHTML = 'Quota <b>' + (curAlt != null ? fmt(curAlt, 0) + ' m' : '–') + '</b> · pendenza da ' + slopeFrom;
     const why = suggestMode();
     $('assistWhy').textContent = started ? why : 'In attesa del GPS';
-    [...$('modes').children].forEach((el, i) => el.classList.toggle('on', i === modeIdx));
+    [...$('modes').children].forEach((el, i) => el.classList.toggle('on', started && i === modeIdx));
     if (miniBuf.length > 2) {
       const xs = miniBuf.map((_, i) => i), p = profilePath(xs, miniBuf, 200, 56, 6);
       const line = p.map((q) => q[0].toFixed(1) + ',' + q[1].toFixed(1)).join(' ');

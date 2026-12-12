@@ -1,5 +1,5 @@
 /* TrailDash service worker: app disponibile offline */
-const APP_CACHE = 'td-app-v2';
+const APP_CACHE = 'td-app-v3';
 const TILE_CACHE = 'td-tiles-v1';
 const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'lib/leaflet.js', 'lib/leaflet.css', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon.svg'];
 self.addEventListener('install', (e) => {
