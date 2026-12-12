@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#1D252C"/>
+      <stop offset="1" stop-color="#0B0E10"/>
+    </radialGradient>
+    <linearGradient id="mt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A4650"/>
+      <stop offset="1" stop-color="#1A2026"/>
+    </linearGradient>
+    <clipPath id="dial"><circle cx="256" cy="268" r="140"/></clipPath>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- quadrante: traccia e arco lime (225° di apertura) -->
+  <path d="M136.8 387.2 A168 168 0 1 1 375.2 387.2" fill="none" stroke="#262E35" stroke-width="30" stroke-linecap="round"/>
+  <path d="M136.8 387.2 A168 168 0 0 1 362.4 138.6" fill="none" stroke="#C6F432" stroke-width="30" stroke-linecap="round"/>
+  <!-- tacche -->
+  <g stroke="#0B0E10" stroke-width="5">
+    <line x1="256" y1="88" x2="256" y2="128" transform="rotate(-90 256 268)"/>
+    <line x1="256" y1="88" x2="256" y2="128" transform="rotate(-45 256 268)"/>
+    <line x1="256" y1="88" x2="256" y2="128"/>
+  </g>
+  <!-- montagne dentro il quadrante -->
+  <g clip-path="url(#dial)">
+    <path d="M90 420 L196 262 L238 314 L300 214 L430 420 Z" fill="url(#mt)"/>
+    <path d="M300 214 L326 256 L308 250 L294 266 L282 244 L268 262 Z" fill="#F2F4F5"/>
+    <!-- sentiero a tornanti -->
+    <path d="M178 408 C230 392 300 384 318 362 C334 342 236 346 252 322 C266 302 318 300 304 278" fill="none" stroke="#C6F432" stroke-width="9" stroke-linecap="round" stroke-dasharray="1 18"/>
+  </g>
+  <!-- lancetta -->
+  <path d="M249 274 L346 158 L263 284 Z" fill="#FF9A4D"/>
+  <circle cx="256" cy="278" r="20" fill="#0B0E10" stroke="#F2F4F5" stroke-width="7"/>
+</svg>
